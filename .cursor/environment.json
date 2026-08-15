@@ -1,0 +1,4 @@
+{
+  "name": "gpt4share",
+  "install": "bash .cursor/install.sh"
+}
